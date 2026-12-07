@@ -2,6 +2,24 @@
 
 An AppleScript utility to move notifications to the center of the screen on wide displays.
 
+## Install and Usage
+
+The repository holds two copies of the utility, built from the same AppleScript:
+
+- `Center Notifications on Wide Displays.zip` is the compiled app. Use this one unless you want to change the script.
+- `Center Notifications on Wide Displays.scpt` is the script source. Use it to build the app yourself or to edit the script.
+
+To install the compiled app:
+
+1. Download `Center Notifications on Wide Displays.zip` and uncompress it.
+2. Copy `Center Notifications on Wide Displays.app` to your user's `~/Applications` folder.
+3. Open the app. It prompts for permission to control System Events and Accessibility features. Grant both.
+4. Right-click the app's icon in the task bar, select Options, Open at Login.
+
+Once running, the app stays in the background and checks the Notification Center window every 15 seconds. On wide displays it moves notifications to the center of the screen; on narrower displays it leaves them (or puts them back) in the top right corner. Quit the app from its icon to stop it. It writes a log to `~/Library/Application Support/center-notifications-on-wide-displays.log`.
+
+See [Installation](#installation) for building the app from the `.scpt` source and [Setup](#setup) for the permissions step in more detail.
+
 ## Why
 
 ### Short answer
